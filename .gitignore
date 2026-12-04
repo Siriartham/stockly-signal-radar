@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+
+# Data Cache (Do not upload 4,000 JSON files to GitHub)
+data/cache/
+data/companies.json
+
+# Mac/Windows OS files
+.DS_Store
+Thumbs.db

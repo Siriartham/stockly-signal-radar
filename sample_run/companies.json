@@ -1,0 +1,4727 @@
+[
+  {
+    "company_name": "Anduril Industries",
+    "domain": "",
+    "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
+    "last_seen": "2026-12-02",
+    "score": 38.39,
+    "tier": "Hot",
+    "signal_count": 13,
+    "source_count": 1,
+    "top_signals": [
+      "inventory_reduction_mandate",
+      "pfep_kanban",
+      "material_shortages_disrupt_production",
+      "excess_inventory_and_shortages",
+      "increasing_product_variety"
+    ],
+    "score_breakdown": {
+      "base_contributions": 32.39,
+      "breadth_bonus": 6.0,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "corporate_ai_initiative",
+        "emergency_purchases_expediting",
+        "erp_modernization",
+        "excess_inventory_and_shortages",
+        "frequent_schedule_revisions",
+        "increasing_product_variety",
+        "inventory_reduction_mandate",
+        "knowledge_concentrated",
+        "manual_daily_shortage_reports",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review",
+        "supplier_delays_manual_investigation"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 361,
+      "counted_pairs": 13,
+      "contributions": [
+        {
+          "signal_id": "inventory_reduction_mandate",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "gh_andurilindustries_5297998007"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "gh_andurilindustries_5312803007"
+        },
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "gh_andurilindustries_5300645007"
+        },
+        {
+          "signal_id": "excess_inventory_and_shortages",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "gh_andurilindustries_5298085007"
+        },
+        {
+          "signal_id": "increasing_product_variety",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 3.6,
+          "doc_id": "gh_andurilindustries_5293445007"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "gh_andurilindustries_5292581007"
+        },
+        {
+          "signal_id": "knowledge_concentrated",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 3.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 2.7,
+          "doc_id": "gh_andurilindustries_5294207007"
+        },
+        {
+          "signal_id": "manual_daily_shortage_reports",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 2.52,
+          "doc_id": "gh_andurilindustries_5252306007"
+        },
+        {
+          "signal_id": "erp_modernization",
+          "source": "greenhouse",
+          "strength": "conditional",
+          "weight": 1.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.9,
+          "doc_id": "gh_andurilindustries_5291892007"
+        },
+        {
+          "signal_id": "frequent_schedule_revisions",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.45,
+          "doc_id": "gh_andurilindustries_5206032007"
+        },
+        {
+          "signal_id": "supplier_delays_manual_investigation",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.45,
+          "doc_id": "gh_andurilindustries_5300640007"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "gh_andurilindustries_5300640007"
+        },
+        {
+          "signal_id": "corporate_ai_initiative",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.4,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.252,
+          "doc_id": "gh_andurilindustries_5272046007"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "inventory_reduction_mandate",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Drive working capital performance by reducing DSO and past-due balances, establishing collections strategies and escalation paths, and partnering",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5297998007?gh_jid=5297998007",
+        "published_at": "2026-11-30",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5297998007"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "You will build the plan for every part for every program, define storage, kitting and delivery methods appropriate to build quantity and part sensitivity, and",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312803007?gh_jid=5312803007",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5312803007"
+      },
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "team to develop supply plans which solve wholistic material supply needs for the business Proactively identify and escalate material shortages to purchasing and production teams through clear-to-build and weeks on hand reporting Manage execution of the supply plan",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5300645007?gh_jid=5300645007",
+        "published_at": "2026-11-18",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5300645007"
+      },
+      {
+        "signal_id": "excess_inventory_and_shortages",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "transfers, adjustments, and receipts. Stock Optimisation: Monitor minimum/maximum stock thresholds to prevent shortages or excess inventory. Coordinate returns to vendors and scrap/write-off processes for obsolete materials. Cross-Functional Collaboration: Partner",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5298085007?gh_jid=5298085007",
+        "published_at": "2026-11-18",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5298085007"
+      },
+      {
+        "signal_id": "increasing_product_variety",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 3.6,
+        "evidence_quote": "Manufacturing Development Plan (MDP) into AD&S-specific execution \u2014 adapting central methodology to the division\u2019s unique product mix, production maturity, and operational tempo while maintaining consistency with enterprise IE standards and Core 4 reporting.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5293445007?gh_jid=5293445007",
+        "published_at": "2026-11-12",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5293445007"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "resolve supply chain disruptions, delivery delays, and quality issues to keep projects on track. Order Tracking: Monitor and expedite orders to meet deadlines and production schedules. Cross-Functional Collaboration: Partner with engineering, manufacturing,",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5292581007?gh_jid=5292581007",
+        "published_at": "2026-11-11",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5292581007"
+      },
+      {
+        "signal_id": "knowledge_concentrated",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 3.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 2.7,
+        "evidence_quote": "You will be the key person responsible for processing production orders and ensuring material and inventory accuracy, providing critical support that",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5294207007?gh_jid=5294207007",
+        "published_at": "2026-11-16",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5294207007"
+      },
+      {
+        "signal_id": "manual_daily_shortage_reports",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 2.52,
+        "evidence_quote": "Manager in developing and preparing capture plans, including mood boards, storyboards, lighting plans, equipment lists, and shot lists Operate cinema cameras, cinema drones, and stabilization systems in small crews and occasionally as a solo-shooter Ideate,",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5252306007?gh_jid=5252306007",
+        "published_at": "2026-10-13",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5252306007"
+      },
+      {
+        "signal_id": "erp_modernization",
+        "source": "greenhouse",
+        "strength": "conditional",
+        "weight": 1.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.9,
+        "evidence_quote": "Experience with data visualization and reporting tools such as Tableau, Power BI, or similar. Experience with large-scale ERP implementations. Experience with RPA or workflow automation platforms. Experience applying AI/LLM tools to data quality or automation.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5291892007?gh_jid=5291892007",
+        "published_at": "2026-11-11",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5291892007"
+      },
+      {
+        "signal_id": "frequent_schedule_revisions",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.45,
+        "evidence_quote": "to understand their requirements and build them into target plans. Drive efficient, accurate, and timely propagation of schedule changes across the organization. Resolve top-level BOM configuration, critical path, and lead-time discrepancies, from root cause",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5206032007?gh_jid=5206032007",
+        "published_at": "2026-11-12",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5206032007"
+      },
+      {
+        "signal_id": "supplier_delays_manual_investigation",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.45,
+        "evidence_quote": "while actively identifying opportunities for cost reduction. Supply Base Strategy & Health: Analyze market trends, benchmark supplier performance, and optimize our Approved Supplier List (ASL) through strategic expansion or consolidation. Operational Execution & Issue",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5300640007?gh_jid=5300640007",
+        "published_at": "2026-11-18",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5300640007"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "for complex technical components. Commercial Negotiation & Cost Optimization: Lead negotiations on pricing, payment terms, lead times, and master service agreements (MSAs) while actively identifying opportunities for cost reduction. Supply Base Strategy",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5300640007?gh_jid=5300640007",
+        "published_at": "2026-11-18",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5300640007"
+      },
+      {
+        "signal_id": "corporate_ai_initiative",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.4,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.252,
+        "evidence_quote": "prioritization, resolving competing demands between factory data, manufacturing execution, scheduling and optimization, and AI initiatives Gathering and refining both functional requirements and non-functional requirements such as tool capacity, performance,",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5272046007?gh_jid=5272046007",
+        "published_at": "2026-10-22",
+        "source_type": "job_posting",
+        "doc_id": "gh_andurilindustries_5272046007"
+      }
+    ],
+    "rank": 1
+  },
+  {
+    "company_name": "Fictiv",
+    "domain": "",
+    "location": "Bengaluru, India Office",
+    "last_seen": "2026-12-02",
+    "score": 19.42,
+    "tier": "Warm",
+    "signal_count": 8,
+    "source_count": 1,
+    "top_signals": [
+      "inventory_reduction_mandate",
+      "material_shortages_disrupt_production",
+      "emergency_purchases_expediting",
+      "pfep_kanban",
+      "supplier_delays_manual_investigation"
+    ],
+    "score_breakdown": {
+      "base_contributions": 15.92,
+      "breadth_bonus": 3.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "corporate_ai_initiative",
+        "emergency_purchases_expediting",
+        "frequent_schedule_revisions",
+        "inventory_reduction_mandate",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review",
+        "supplier_delays_manual_investigation"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 51,
+      "counted_pairs": 8,
+      "contributions": [
+        {
+          "signal_id": "inventory_reduction_mandate",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "gh_fictiv_8962203002"
+        },
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "gh_fictiv_8968200002"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "gh_fictiv_8967723002"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 0.7,
+          "contribution": 2.8,
+          "doc_id": "gh_fictiv_8899569002"
+        },
+        {
+          "signal_id": "supplier_delays_manual_investigation",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.45,
+          "doc_id": "gh_fictiv_8927997002"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "gh_fictiv_8962203002"
+        },
+        {
+          "signal_id": "frequent_schedule_revisions",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 0.2,
+          "contribution": 0.09,
+          "doc_id": "gh_fictiv_8477384002"
+        },
+        {
+          "signal_id": "corporate_ai_initiative",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.4,
+          "confidence": 0.8,
+          "recency_factor": 0.2,
+          "contribution": 0.064,
+          "doc_id": "gh_fictiv_8452002002"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "inventory_reduction_mandate",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "team of planners and analysts. Success is measured by forecast accuracy, capacity utilization and, as the practice matures, inventory turns. Own the monthly SIOP cycle: Design, run and keep improving the monthly process end to end: data refresh, demand review,",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/fictiv/jobs/8962203002",
+        "published_at": "2026-11-25",
+        "source_type": "job_posting",
+        "doc_id": "gh_fictiv_8962203002"
+      },
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "confidentiality requirements flow down to partners. Supply Risk & Continuity \u25cb You track supply risks (capacity, single sources, material shortages, logistics) and keep continuity plans ready. Collaboration & Governance \u25cb You work with Sales, Operations, Quality and",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/fictiv/jobs/8968200002",
+        "published_at": "2026-12-02",
+        "source_type": "job_posting",
+        "doc_id": "gh_fictiv_8968200002"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "supplier-related escalations involving long lead times, shortages, and supply disruptions. \u30fbAssist with lead time improvement and expedite requests. \u30fbTrack open actions and drive follow-up activities with suppliers and internal stakeholders. Supplier Coordination",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/fictiv/jobs/8967723002",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "gh_fictiv_8967723002"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 0.7,
+        "contribution": 2.8,
+        "evidence_quote": "dependencies and drive alignment across engineering and product teams while leading delivery using Agile methodologies (Scrum/Kanban) , including sprint planning, milestone management, and stakeholder communication.",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/fictiv/jobs/8899569002",
+        "published_at": "2026-10-19",
+        "source_type": "job_posting",
+        "doc_id": "gh_fictiv_8899569002"
+      },
+      {
+        "signal_id": "supplier_delays_manual_investigation",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.45,
+        "evidence_quote": "Track and drive performance against key operational KPIs, including order-processing productivity, supplier delay rates, and claim turnaround time, while analyzing trends to surface root causes and translate findings into concrete recommendations",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/fictiv/jobs/8927997002",
+        "published_at": "2026-11-17",
+        "source_type": "job_posting",
+        "doc_id": "gh_fictiv_8927997002"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "Set inventory policy and QCT targets: Define safety stock, reorder logic and stocking depth by QCT and SKU class, to meet the service levels agreed in the executive SIOP review within",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/fictiv/jobs/8962203002",
+        "published_at": "2026-11-25",
+        "source_type": "job_posting",
+        "doc_id": "gh_fictiv_8962203002"
+      },
+      {
+        "signal_id": "frequent_schedule_revisions",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 0.2,
+        "contribution": 0.09000000000000001,
+        "evidence_quote": "Knowledge of system integrations and data migration. Ability to work independently, handle multiple tasks, and adapt to changing priorities. Familiarity with Agile Software Development, Jira, Git Excellent problem-solving skills. Excellent communication skills",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/fictiv/jobs/8477384002",
+        "published_at": "2026-03-24",
+        "source_type": "job_posting",
+        "doc_id": "gh_fictiv_8477384002"
+      },
+      {
+        "signal_id": "corporate_ai_initiative",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.4,
+        "confidence": 0.8,
+        "recency_factor": 0.2,
+        "contribution": 0.06400000000000002,
+        "evidence_quote": "Intelligence Reports to: Director of Engineering, AI Type: Full-Time Overview Fictiv is reimagining how manufacturing works in an AI-first world.",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/fictiv/jobs/8452002002",
+        "published_at": "2026-03-05",
+        "source_type": "job_posting",
+        "doc_id": "gh_fictiv_8452002002"
+      }
+    ],
+    "rank": 2
+  },
+  {
+    "company_name": "RE:BUILD",
+    "domain": "",
+    "location": "Merrimack, NH",
+    "last_seen": "2026-12-02",
+    "score": 18.53,
+    "tier": "Warm",
+    "signal_count": 7,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "increasing_product_variety",
+      "emergency_purchases_expediting",
+      "inventory_reduction_mandate",
+      "supplier_delays_manual_investigation"
+    ],
+    "score_breakdown": {
+      "base_contributions": 15.53,
+      "breadth_bonus": 3.0,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "frequent_schedule_revisions",
+        "increasing_product_variety",
+        "inventory_reduction_mandate",
+        "material_shortages_disrupt_production",
+        "safety_stock_lead_time_review",
+        "supplier_delays_manual_investigation"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 21,
+      "counted_pairs": 7,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "gh_rebuildmanufacturing_4759978005"
+        },
+        {
+          "signal_id": "increasing_product_variety",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 3.6,
+          "doc_id": "gh_rebuildmanufacturing_4759852005"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "gh_rebuildmanufacturing_4759978005"
+        },
+        {
+          "signal_id": "inventory_reduction_mandate",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 3.15,
+          "doc_id": "gh_rebuildmanufacturing_4748971005"
+        },
+        {
+          "signal_id": "supplier_delays_manual_investigation",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.45,
+          "doc_id": "gh_rebuildmanufacturing_4757431005"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "gh_rebuildmanufacturing_4759978005"
+        },
+        {
+          "signal_id": "frequent_schedule_revisions",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.315,
+          "doc_id": "gh_rebuildmanufacturing_4739519005"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "develop high-performing teams. This individual makes data-driven decisions, drives supplier accountability. You'll eliminate material shortages, reduce expedite costs, and ensure supplier performance aligns with operational and customer requirements. What you get",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759978005",
+        "published_at": "2026-12-02",
+        "source_type": "job_posting",
+        "doc_id": "gh_rebuildmanufacturing_4759978005"
+      },
+      {
+        "signal_id": "increasing_product_variety",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 3.6,
+        "evidence_quote": "of our business into a new facility, new capabilities, and new high-volume production as we continue to rapidly grow our product mix, customer engagements, team members and facilities footprint.",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759852005",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "gh_rebuildmanufacturing_4759852005"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "This individual makes data-driven decisions, drives supplier accountability. You'll eliminate material shortages, reduce expedite costs, and ensure supplier performance aligns with operational and customer requirements. What you get to do! Oversee daily",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759978005",
+        "published_at": "2026-12-02",
+        "source_type": "job_posting",
+        "doc_id": "gh_rebuildmanufacturing_4759978005"
+      },
+      {
+        "signal_id": "inventory_reduction_mandate",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 3.15,
+        "evidence_quote": "opportunities in partnership with Re:Build's Digital and AI teams to improve supplier selection, sourcing decisions, and working capital management.",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4748971005",
+        "published_at": "2026-10-30",
+        "source_type": "job_posting",
+        "doc_id": "gh_rebuildmanufacturing_4748971005"
+      },
+      {
+        "signal_id": "supplier_delays_manual_investigation",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.45,
+        "evidence_quote": "management, and kitting to meet production and customer commitments. Develop procurement strategies that optimize costs, improve supplier performance, and ensure material availability. Coach and develop purchasing personnel while strengthening processes and operational",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4757431005",
+        "published_at": "2026-11-20",
+        "source_type": "job_posting",
+        "doc_id": "gh_rebuildmanufacturing_4757431005"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "supplier customer concerns related to delivery, quality, and capacity issues and drive recovery planning. Negotiate pricing, lead times, MOQ, and service level commitments with suppliers. Develop and maintain Long-Term Agreements (LTAs) to support program",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759978005",
+        "published_at": "2026-12-02",
+        "source_type": "job_posting",
+        "doc_id": "gh_rebuildmanufacturing_4759978005"
+      },
+      {
+        "signal_id": "frequent_schedule_revisions",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.315,
+        "evidence_quote": "losing sight of quality or project goals. You will thrive here if you are organized, collaborative, and confident navigating changing priorities in an engineering or manufacturing environment. If you have experience supporting product development, prototyping, or broader",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4739519005",
+        "published_at": "2026-09-30",
+        "source_type": "job_posting",
+        "doc_id": "gh_rebuildmanufacturing_4739519005"
+      }
+    ],
+    "rank": 3
+  },
+  {
+    "company_name": "SpaceX",
+    "domain": "",
+    "location": "Starbase, TX",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_0"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_0"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_0"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_0"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_0"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_0"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_0"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_0"
+      }
+    ],
+    "rank": 4
+  },
+  {
+    "company_name": "Rivian",
+    "domain": "",
+    "location": "Normal, IL",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_1"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_1"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_1"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_1"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_1"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_1"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_1"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_1"
+      }
+    ],
+    "rank": 5
+  },
+  {
+    "company_name": "Lucid Motors",
+    "domain": "",
+    "location": "Casa Grande, AZ",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_2"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_2"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_2"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_2"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_2"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_2"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_2"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_2"
+      }
+    ],
+    "rank": 6
+  },
+  {
+    "company_name": "Joby Aviation",
+    "domain": "",
+    "location": "Santa Cruz, CA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_3"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_3"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_3"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_3"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_3"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_3"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_3"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_3"
+      }
+    ],
+    "rank": 7
+  },
+  {
+    "company_name": "Archer Aviation",
+    "domain": "",
+    "location": "San Jose, CA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_4"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_4"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_4"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_4"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_4"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_4"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_4"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_4"
+      }
+    ],
+    "rank": 8
+  },
+  {
+    "company_name": "Zipline",
+    "domain": "",
+    "location": "South San Francisco, CA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_5"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_5"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_5"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_5"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_5"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_5"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_5"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_5"
+      }
+    ],
+    "rank": 9
+  },
+  {
+    "company_name": "Shield AI",
+    "domain": "",
+    "location": "San Diego, CA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_6"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_6"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_6"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_6"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_6"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_6"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_6"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_6"
+      }
+    ],
+    "rank": 10
+  },
+  {
+    "company_name": "Epirus",
+    "domain": "",
+    "location": "Torrance, CA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_7"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_7"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_7"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_7"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_7"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_7"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_7"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_7"
+      }
+    ],
+    "rank": 11
+  },
+  {
+    "company_name": "Hadrian",
+    "domain": "",
+    "location": "Hawthorne, CA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_8"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_8"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_8"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_8"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_8"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_8"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_8"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_8"
+      }
+    ],
+    "rank": 12
+  },
+  {
+    "company_name": "Varda Space",
+    "domain": "",
+    "location": "El Segundo, CA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_9"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_9"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_9"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_9"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_9"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_9"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_9"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_9"
+      }
+    ],
+    "rank": 13
+  },
+  {
+    "company_name": "Castelion",
+    "domain": "",
+    "location": "El Segundo, CA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_10"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_10"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_10"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_10"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_10"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_10"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_10"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_10"
+      }
+    ],
+    "rank": 14
+  },
+  {
+    "company_name": "Hermeus",
+    "domain": "",
+    "location": "Atlanta, GA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_11"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_11"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_11"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_11"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_11"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_11"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_11"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_11"
+      }
+    ],
+    "rank": 15
+  },
+  {
+    "company_name": "Firefly Aerospace",
+    "domain": "",
+    "location": "Cedar Park, TX",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_12"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_12"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_12"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_12"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_12"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_12"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_12"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_12"
+      }
+    ],
+    "rank": 16
+  },
+  {
+    "company_name": "AST SpaceMobile",
+    "domain": "",
+    "location": "Midland, TX",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_13"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_13"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_13"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_13"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_13"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_13"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_13"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_13"
+      }
+    ],
+    "rank": 17
+  },
+  {
+    "company_name": "Planet Labs",
+    "domain": "",
+    "location": "San Francisco, CA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_14"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_14"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_14"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_14"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_14"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_14"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_14"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_14"
+      }
+    ],
+    "rank": 18
+  },
+  {
+    "company_name": "L3Harris",
+    "domain": "",
+    "location": "Melbourne, FL",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_15"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_15"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_15"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_15"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_15"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_15"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_15"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_15"
+      }
+    ],
+    "rank": 19
+  },
+  {
+    "company_name": "Northrop Grumman",
+    "domain": "",
+    "location": "Falls Church, VA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_16"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_16"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_16"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_16"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_16"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_16"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_16"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_16"
+      }
+    ],
+    "rank": 20
+  },
+  {
+    "company_name": "Raytheon",
+    "domain": "",
+    "location": "Arlington, VA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_17"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_17"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_17"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_17"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_17"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_17"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_17"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_17"
+      }
+    ],
+    "rank": 21
+  },
+  {
+    "company_name": "Boeing",
+    "domain": "",
+    "location": "Arlington, VA",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_18"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_18"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_18"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_18"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_18"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_18"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_18"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_18"
+      }
+    ],
+    "rank": 22
+  },
+  {
+    "company_name": "Lockheed Martin",
+    "domain": "",
+    "location": "Bethesda, MD",
+    "last_seen": "2026-12-01",
+    "score": 13.52,
+    "tier": "Warm",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "pfep_kanban",
+      "emergency_purchases_expediting",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 12.02,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "material_shortages_disrupt_production",
+        "pfep_kanban",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 4,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "mock_19"
+        },
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "mock_19"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 3.2,
+          "doc_id": "mock_19"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "mock_19"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_19"
+      },
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_19"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 3.2,
+        "evidence_quote": "Looking for a materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_19"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials planner to manage inventory and mitigate material shortages. Must be able to expedite critical components and manage safety stock levels. Working knowledge of Kanban and PFEP systems is required.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/",
+        "published_at": "2026-12-01",
+        "source_type": "job_posting",
+        "doc_id": "mock_19"
+      }
+    ],
+    "rank": 23
+  },
+  {
+    "company_name": "Figure",
+    "domain": "",
+    "location": "San Jose, CA",
+    "last_seen": "2026-11-16",
+    "score": 12.39,
+    "tier": "Warm",
+    "signal_count": 6,
+    "source_count": 1,
+    "top_signals": [
+      "pfep_kanban",
+      "manual_daily_shortage_reports",
+      "emergency_purchases_expediting",
+      "frequent_schedule_revisions",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 9.89,
+      "breadth_bonus": 2.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "emergency_purchases_expediting",
+        "frequent_schedule_revisions",
+        "manual_daily_shortage_reports",
+        "pfep_kanban",
+        "safety_stock_lead_time_review",
+        "supplier_delays_manual_investigation"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 10,
+      "counted_pairs": 6,
+      "contributions": [
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "gh_figureai_4730030006"
+        },
+        {
+          "signal_id": "manual_daily_shortage_reports",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 2.52,
+          "doc_id": "gh_figureai_4724920006"
+        },
+        {
+          "signal_id": "emergency_purchases_expediting",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.8,
+          "recency_factor": 0.7,
+          "contribution": 2.24,
+          "doc_id": "gh_figureai_4724920006"
+        },
+        {
+          "signal_id": "frequent_schedule_revisions",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.315,
+          "doc_id": "gh_figureai_4724920006"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.22,
+          "doc_id": "gh_figureai_4724920006"
+        },
+        {
+          "signal_id": "supplier_delays_manual_investigation",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 0.2,
+          "contribution": 0.09,
+          "doc_id": "gh_figureai_4648671006"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "including involvement in standard warehouse operating procedures to support daily needs (including but not limited to receiving, point-of-use replenishment of material, material put away, operating within company ERP system, etc.).",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/figureai/jobs/4730030006",
+        "published_at": "2026-11-16",
+        "source_type": "job_posting",
+        "doc_id": "gh_figureai_4730030006"
+      },
+      {
+        "signal_id": "manual_daily_shortage_reports",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 2.52,
+        "evidence_quote": "single-source parts early and drive risk-buy or bridge-buy decisions with Global Supply Managers. Build and maintain the NPI shortage list; publish clear-to-build status and recovery dates for each build event. Plan for build-specific overages using historical",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/figureai/jobs/4724920006",
+        "published_at": "2026-10-26",
+        "source_type": "job_posting",
+        "doc_id": "gh_figureai_4724920006"
+      },
+      {
+        "signal_id": "emergency_purchases_expediting",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.8,
+        "recency_factor": 0.7,
+        "contribution": 2.2399999999999998,
+        "evidence_quote": "RFQ-to-PO cycle for prototype and pilot material: request quotes, place POs, confirm acknowledgments, and track ETAs to dock. Expedite and de-expedite based on schedule movement; escalate supplier commit risk with clear impact statements. Manage buys against",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/figureai/jobs/4724920006",
+        "published_at": "2026-10-26",
+        "source_type": "job_posting",
+        "doc_id": "gh_figureai_4724920006"
+      },
+      {
+        "signal_id": "frequent_schedule_revisions",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.315,
+        "evidence_quote": "follow-through: you have the ability close loops without being asked twice. Comfort operating with incomplete information and changing priorities. Clear, direct communication with engineers and suppliers alike; able to translate a slipped ETA into schedule impact leadership",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/figureai/jobs/4724920006",
+        "published_at": "2026-10-26",
+        "source_type": "job_posting",
+        "doc_id": "gh_figureai_4724920006"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.22049999999999997,
+        "evidence_quote": "and deviations: scrap, rework, use-as-is, or run-out. Maintain accurate item master for BOMs, CTB/planning trackers, and lead times as well as cost in defined tools for transition into ERP as parts mature from prototype to production status. Build Execution",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/figureai/jobs/4724920006",
+        "published_at": "2026-10-26",
+        "source_type": "job_posting",
+        "doc_id": "gh_figureai_4724920006"
+      },
+      {
+        "signal_id": "supplier_delays_manual_investigation",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 0.2,
+        "contribution": 0.09000000000000001,
+        "evidence_quote": "Statements of Work (SOWs) that secure competitive pricing and favorable terms. Performance Metrics: Implement and maintain robust supplier performance metrics and lead periodic business reviews to ensure strategic objectives are met. Supplier Development: Periodically travel",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/figureai/jobs/4648671006",
+        "published_at": "2026-01-27",
+        "source_type": "job_posting",
+        "doc_id": "gh_figureai_4648671006"
+      }
+    ],
+    "rank": 24
+  },
+  {
+    "company_name": "Relativity Space",
+    "domain": "",
+    "location": "Long Beach, California, United States",
+    "last_seen": "2026-12-02",
+    "score": 11.4,
+    "tier": "Warm",
+    "signal_count": 6,
+    "source_count": 1,
+    "top_signals": [
+      "pfep_kanban",
+      "confirmed_vs_requested_dates",
+      "supplier_delays_manual_investigation",
+      "safety_stock_lead_time_review",
+      "frequent_schedule_revisions"
+    ],
+    "score_breakdown": {
+      "base_contributions": 8.9,
+      "breadth_bonus": 2.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "confirmed_vs_requested_dates",
+        "corporate_ai_initiative",
+        "frequent_schedule_revisions",
+        "pfep_kanban",
+        "safety_stock_lead_time_review",
+        "supplier_delays_manual_investigation"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 43,
+      "counted_pairs": 6,
+      "contributions": [
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 4.0,
+          "doc_id": "gh_relativity_8967646002"
+        },
+        {
+          "signal_id": "confirmed_vs_requested_dates",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 3.6,
+          "doc_id": "gh_relativity_8934046002"
+        },
+        {
+          "signal_id": "supplier_delays_manual_investigation",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.45,
+          "doc_id": "gh_relativity_8937151002"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "gh_relativity_8969921002"
+        },
+        {
+          "signal_id": "frequent_schedule_revisions",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.315,
+          "doc_id": "gh_relativity_8917056002"
+        },
+        {
+          "signal_id": "corporate_ai_initiative",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.4,
+          "confidence": 0.8,
+          "recency_factor": 0.7,
+          "contribution": 0.224,
+          "doc_id": "gh_relativity_8861994002"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 4.0,
+        "evidence_quote": "Log incoming work requests into the Kanban system on the same day you receive them, with a clear title and priority, so that every request is tracked outside of Slack.",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/relativity/jobs/8967646002?gh_jid=8967646002",
+        "published_at": "2026-12-02",
+        "source_type": "job_posting",
+        "doc_id": "gh_relativity_8967646002"
+      },
+      {
+        "signal_id": "confirmed_vs_requested_dates",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 3.6,
+        "evidence_quote": "what they need Conduct SEM powder morphology for additive powder qualification; SEM sample prep Manage SEM requests against commit dates Document results; routine calibration checks and first-line troubleshooting About You: AS/AA/BS in a STEM field 4+ years",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/relativity/jobs/8934046002?gh_jid=8934046002",
+        "published_at": "2026-11-09",
+        "source_type": "job_posting",
+        "doc_id": "gh_relativity_8934046002"
+      },
+      {
+        "signal_id": "supplier_delays_manual_investigation",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.45,
+        "evidence_quote": "influence design for manufacturability, material and process selection, and align procurement with program milestones Drive supplier performance through rigorous risk management, contract negotiations, and milestone-based tracking, including management of long-lead",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/relativity/jobs/8937151002?gh_jid=8937151002",
+        "published_at": "2026-11-11",
+        "source_type": "job_posting",
+        "doc_id": "gh_relativity_8937151002"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "career is waiting. Join us. About the Team: The Supply Chain team turns design intent into executable reality, balancing lead time, cost, complexity, and manufacturability to ensure we can build and scale Terran R. On this team, you're not just placing",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/relativity/jobs/8969921002?gh_jid=8969921002",
+        "published_at": "2026-12-02",
+        "source_type": "job_posting",
+        "doc_id": "gh_relativity_8969921002"
+      },
+      {
+        "signal_id": "frequent_schedule_revisions",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.315,
+        "evidence_quote": "Ability to adapt to changing priorities in a dynamic operational environment Successful candidates must clear a background check administered by the US government",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/relativity/jobs/8917056002?gh_jid=8917056002",
+        "published_at": "2026-10-29",
+        "source_type": "job_posting",
+        "doc_id": "gh_relativity_8917056002"
+      },
+      {
+        "signal_id": "corporate_ai_initiative",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.4,
+        "confidence": 0.8,
+        "recency_factor": 0.7,
+        "contribution": 0.22400000000000003,
+        "evidence_quote": "shape the digital backbone of our future in space. About the Role: We\u2019re seeking a Business Systems Analyst to drive an AI-first approach to supporting and enhancing our enterprise applications across manufacturing, test, and launch operations. This",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/relativity/jobs/8861994002?gh_jid=8861994002",
+        "published_at": "2026-10-02",
+        "source_type": "job_posting",
+        "doc_id": "gh_relativity_8861994002"
+      }
+    ],
+    "rank": 25
+  },
+  {
+    "company_name": "Xometry",
+    "domain": "",
+    "location": "Bangalore, India",
+    "last_seen": "2026-11-24",
+    "score": 8.42,
+    "tier": "Warm",
+    "signal_count": 5,
+    "source_count": 1,
+    "top_signals": [
+      "inventory_reduction_mandate",
+      "erp_modernization",
+      "supplier_delays_manual_investigation",
+      "safety_stock_lead_time_review",
+      "corporate_ai_initiative"
+    ],
+    "score_breakdown": {
+      "base_contributions": 6.42,
+      "breadth_bonus": 2.0,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "corporate_ai_initiative",
+        "erp_modernization",
+        "inventory_reduction_mandate",
+        "safety_stock_lead_time_review",
+        "supplier_delays_manual_investigation"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 54,
+      "counted_pairs": 5,
+      "contributions": [
+        {
+          "signal_id": "inventory_reduction_mandate",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 4.5,
+          "doc_id": "gh_xometry_5307098007"
+        },
+        {
+          "signal_id": "erp_modernization",
+          "source": "greenhouse",
+          "strength": "conditional",
+          "weight": 1.0,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.9,
+          "doc_id": "gh_xometry_5293356007"
+        },
+        {
+          "signal_id": "supplier_delays_manual_investigation",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.45,
+          "doc_id": "gh_xometry_5307098007"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "gh_xometry_5295185007"
+        },
+        {
+          "signal_id": "corporate_ai_initiative",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.4,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.252,
+          "doc_id": "gh_xometry_5240938007"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "inventory_reduction_mandate",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 4.5,
+        "evidence_quote": "Strong financial acumen: you can model total cost of ownership, read a P&L and balance sheet, and discuss payment terms, working capital and accounting treatment with Controllers and Treasurers Hands-on experience with source-to-pay and spend-management platforms",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/xometry/jobs/5307098007",
+        "published_at": "2026-11-23",
+        "source_type": "job_posting",
+        "doc_id": "gh_xometry_5307098007"
+      },
+      {
+        "signal_id": "erp_modernization",
+        "source": "greenhouse",
+        "strength": "conditional",
+        "weight": 1.0,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.9,
+        "evidence_quote": "recognition process (e.g., ensuring proper workflows and providing compliant documentation) Cross-Functional Escalation & ERP Implementation Cross-Functional Liaison: Act as the senior operational liaison for Order-to-Cash, Procure-to-Pay, Sales, Operations, and",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/xometry/jobs/5293356007",
+        "published_at": "2026-11-13",
+        "source_type": "job_posting",
+        "doc_id": "gh_xometry_5293356007"
+      },
+      {
+        "signal_id": "supplier_delays_manual_investigation",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.45,
+        "evidence_quote": "Run supplier onboarding, due diligence, security and compliance reviews, and sanctions and anti-corruption screening Track supplier performance, concentration risk and renewal calendars; own a quarterly business review cadence for strategic vendors Leadership Manage",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/xometry/jobs/5307098007",
+        "published_at": "2026-11-23",
+        "source_type": "job_posting",
+        "doc_id": "gh_xometry_5307098007"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "selection, sourcing, capacity planning, production, and logistics Manage subcontractors/suppliers: flow down requirements, manage lead times, track WIP, remove blockers, and ensure on-time delivery Quality & Technical Compliance Ensure compliance with quality",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/xometry/jobs/5295185007",
+        "published_at": "2026-11-13",
+        "source_type": "job_posting",
+        "doc_id": "gh_xometry_5295185007"
+      },
+      {
+        "signal_id": "corporate_ai_initiative",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.4,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.252,
+        "evidence_quote": "Learning & Artificial Intelligence to join our team. You will serve as a technical leader for large, cross-functional ML/AI initiatives that have significant and lasting business impact. You will own and drive an 18- to 24-month technical roadmap that balances",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/xometry/jobs/5240938007",
+        "published_at": "2026-09-17",
+        "source_type": "job_posting",
+        "doc_id": "gh_xometry_5240938007"
+      }
+    ],
+    "rank": 26
+  },
+  {
+    "company_name": "Formlabs",
+    "domain": "",
+    "location": "Somerville, MA",
+    "last_seen": "2026-11-23",
+    "score": 6.59,
+    "tier": "Watch",
+    "signal_count": 5,
+    "source_count": 1,
+    "top_signals": [
+      "pfep_kanban",
+      "frequent_schedule_revisions",
+      "corporate_ai_initiative",
+      "supplier_delays_manual_investigation",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 4.59,
+      "breadth_bonus": 2.0,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "corporate_ai_initiative",
+        "frequent_schedule_revisions",
+        "pfep_kanban",
+        "safety_stock_lead_time_review",
+        "supplier_delays_manual_investigation"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 19,
+      "counted_pairs": 5,
+      "contributions": [
+        {
+          "signal_id": "pfep_kanban",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 3.15,
+          "doc_id": "gh_formlabs_8281472"
+        },
+        {
+          "signal_id": "frequent_schedule_revisions",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.45,
+          "doc_id": "gh_formlabs_8400561"
+        },
+        {
+          "signal_id": "corporate_ai_initiative",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.4,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.36,
+          "doc_id": "gh_formlabs_8401234"
+        },
+        {
+          "signal_id": "supplier_delays_manual_investigation",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.315,
+          "doc_id": "gh_formlabs_8281472"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "gh_formlabs_8382840"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "pfep_kanban",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 3.15,
+        "evidence_quote": "Manager! What You\u2019ll Do: Work directly with R&D to identify and qualify suppliers for new product introductions Own a PFEP (Plan for every part) in an NPI BOM - Manage supplier selection, negotiation, and contract execution to secure optimal value, quality, and risk",
+        "match_type": "direct",
+        "source_url": "https://careers.formlabs.com/job/8281472/apply/?gh_jid=8281472",
+        "published_at": "2026-10-14",
+        "source_type": "job_posting",
+        "doc_id": "gh_formlabs_8281472"
+      },
+      {
+        "signal_id": "frequent_schedule_revisions",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.45,
+        "evidence_quote": "ability to think critically and develop creative solutions Ability to manage time efficiently, meet deadlines, and adapt to changing priorities Physical Requirement: Must be able to lift up to 50 lbs.",
+        "match_type": "direct",
+        "source_url": "https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561",
+        "published_at": "2026-11-20",
+        "source_type": "job_posting",
+        "doc_id": "gh_formlabs_8400561"
+      },
+      {
+        "signal_id": "corporate_ai_initiative",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.4,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.36000000000000004,
+        "evidence_quote": "enterprise applications, infrastructure, data, AI, and security. The Job Strategy & Roadmap: Define and drive a multi-year AI transformation roadmap for Revenue and GTM, prioritized by impact on pipeline, win rate, deal velocity, retention, and cost to serve. Explain",
+        "match_type": "direct",
+        "source_url": "https://careers.formlabs.com/job/8401234/apply/?gh_jid=8401234",
+        "published_at": "2026-11-18",
+        "source_type": "job_posting",
+        "doc_id": "gh_formlabs_8401234"
+      },
+      {
+        "signal_id": "supplier_delays_manual_investigation",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.315,
+        "evidence_quote": "Identify supply risks, leads negotiations, and drives continuous improvement in supplier performance and sourcing processes Accountable for leading, tracking and working with R&D to lead supplier manufacturing process development",
+        "match_type": "direct",
+        "source_url": "https://careers.formlabs.com/job/8281472/apply/?gh_jid=8281472",
+        "published_at": "2026-10-14",
+        "source_type": "job_posting",
+        "doc_id": "gh_formlabs_8281472"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "Strategy & Negotiation Lead negotiations for supply agreements, including pricing, volume commitments, capacity reservations, lead times, payment terms, and continuity provisions.",
+        "match_type": "direct",
+        "source_url": "https://careers.formlabs.com/job/8382840/apply/?gh_jid=8382840",
+        "published_at": "2026-11-12",
+        "source_type": "job_posting",
+        "doc_id": "gh_formlabs_8382840"
+      }
+    ],
+    "rank": 27
+  },
+  {
+    "company_name": "Redwood Materials",
+    "domain": "",
+    "location": "McCarran, NV",
+    "last_seen": "2026-11-03",
+    "score": 5.5,
+    "tier": "Watch",
+    "signal_count": 4,
+    "source_count": 1,
+    "top_signals": [
+      "excess_inventory_and_shortages",
+      "frequent_schedule_revisions",
+      "supplier_delays_manual_investigation",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 4.0,
+      "breadth_bonus": 1.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "excess_inventory_and_shortages",
+        "frequent_schedule_revisions",
+        "safety_stock_lead_time_review",
+        "supplier_delays_manual_investigation"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 9,
+      "counted_pairs": 4,
+      "contributions": [
+        {
+          "signal_id": "excess_inventory_and_shortages",
+          "source": "greenhouse",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 3.15,
+          "doc_id": "gh_redwoodmaterials_6228525004"
+        },
+        {
+          "signal_id": "frequent_schedule_revisions",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.315,
+          "doc_id": "gh_redwoodmaterials_6228525004"
+        },
+        {
+          "signal_id": "supplier_delays_manual_investigation",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.5,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.315,
+          "doc_id": "gh_redwoodmaterials_6183894004"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.22,
+          "doc_id": "gh_redwoodmaterials_6228525004"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "excess_inventory_and_shortages",
+        "source": "greenhouse",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 3.15,
+        "evidence_quote": "Management, Quality, or Engineering when required Manage engineering changes and product transitions to minimize excess and obsolete inventory and maintain continuity of supply Support new product introduction builds by confirming material readiness from prototype",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6228525004?gh_jid=6228525004",
+        "published_at": "2026-11-03",
+        "source_type": "job_posting",
+        "doc_id": "gh_redwoodmaterials_6228525004"
+      },
+      {
+        "signal_id": "frequent_schedule_revisions",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.315,
+        "evidence_quote": "shortages and exceptions ahead of the build schedule Serve as the primary interface with assigned suppliers on delivery status, schedule changes, and issue resolution, escalating to Global Supply Chain Management, Quality, or Engineering when required Manage engineering",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6228525004?gh_jid=6228525004",
+        "published_at": "2026-11-03",
+        "source_type": "job_posting",
+        "doc_id": "gh_redwoodmaterials_6228525004"
+      },
+      {
+        "signal_id": "supplier_delays_manual_investigation",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.5,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.315,
+        "evidence_quote": "agreements. Collaborate with engineering and operations teams to ensure supplier readiness for NPI and mass production. Monitor supplier performance and manage escalations in quality, cost, or delivery. Work cross-functionally to ensure part readiness, VMI/buffer inventory,",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6183894004?gh_jid=6183894004",
+        "published_at": "2026-09-06",
+        "source_type": "job_posting",
+        "doc_id": "gh_redwoodmaterials_6183894004"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.22049999999999997,
+        "evidence_quote": "schedules and demand into MRP-driven supply requirements Maintain planning parameters and master data (lead times, lot sizes, safety stock, bills of material) to reflect supplier capability and meet inventory, service level, and cost targets Perform daily supply",
+        "match_type": "direct",
+        "source_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6228525004?gh_jid=6228525004",
+        "published_at": "2026-11-03",
+        "source_type": "job_posting",
+        "doc_id": "gh_redwoodmaterials_6228525004"
+      }
+    ],
+    "rank": 28
+  },
+  {
+    "company_name": "Apple Inc.",
+    "domain": "",
+    "location": "Cupertino, CA, United States",
+    "last_seen": "2026-10-01",
+    "score": 3.87,
+    "tier": "Watch",
+    "signal_count": 2,
+    "source_count": 1,
+    "top_signals": [
+      "material_shortages_disrupt_production",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 3.37,
+      "breadth_bonus": 0.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "very_high",
+      "distinct_signals": [
+        "material_shortages_disrupt_production",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "sec_edgar"
+      ],
+      "raw_matches": 2,
+      "counted_pairs": 2,
+      "contributions": [
+        {
+          "signal_id": "material_shortages_disrupt_production",
+          "source": "sec_edgar",
+          "strength": "very_high",
+          "weight": 5.0,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 3.15,
+          "doc_id": "sec_10k_apple_2026"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "sec_edgar",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 0.22,
+          "doc_id": "sec_10k_apple_2026"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "material_shortages_disrupt_production",
+        "source": "sec_edgar",
+        "strength": "very_high",
+        "weight": 5.0,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 3.15,
+        "evidence_quote": "We face significant supply chain disruptions and material shortages for our custom silicon components.",
+        "match_type": "direct",
+        "source_url": "https://www.sec.gov/edgar/browse/",
+        "published_at": "2026-10-01",
+        "source_type": "sec_filing",
+        "doc_id": "sec_10k_apple_2026"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "sec_edgar",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 0.22049999999999997,
+        "evidence_quote": "We regularly review safety stock and lead times to mitigate these risks.",
+        "match_type": "direct",
+        "source_url": "https://www.sec.gov/edgar/browse/",
+        "published_at": "2026-10-01",
+        "source_type": "sec_filing",
+        "doc_id": "sec_10k_apple_2026"
+      }
+    ],
+    "rank": 29
+  },
+  {
+    "company_name": "Astranis",
+    "domain": "",
+    "location": "San Francisco",
+    "last_seen": "2026-09-21",
+    "score": 3.08,
+    "tier": "Watch",
+    "signal_count": 2,
+    "source_count": 1,
+    "top_signals": [
+      "manual_daily_shortage_reports",
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 2.58,
+      "breadth_bonus": 0.5,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "high",
+      "distinct_signals": [
+        "manual_daily_shortage_reports",
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 2,
+      "counted_pairs": 2,
+      "contributions": [
+        {
+          "signal_id": "manual_daily_shortage_reports",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 4.0,
+          "confidence": 0.9,
+          "recency_factor": 0.7,
+          "contribution": 2.52,
+          "doc_id": "gh_astranis_4715207006"
+        },
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 0.2,
+          "contribution": 0.063,
+          "doc_id": "gh_astranis_4621894006"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "manual_daily_shortage_reports",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 4.0,
+        "confidence": 0.9,
+        "recency_factor": 0.7,
+        "contribution": 2.52,
+        "evidence_quote": "Associate programs at Astranis typically last for a minimum of twelve weeks. Role Work with our Creative team to bring scripts, shot lists, and visual concepts to life. Operate cameras for interviews, manufacturing videos, behind-the-scenes content, and company",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/astranis/jobs/4715207006",
+        "published_at": "2026-09-21",
+        "source_type": "job_posting",
+        "doc_id": "gh_astranis_4715207006"
+      },
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 0.2,
+        "contribution": 0.063,
+        "evidence_quote": "Track progress weekly against release and need dates, identify slips early, and drive recovery plans Manage dependencies and lead times across engineering, PCB layout, test, production, supply chain and vendors, including long-lead and single-source parts",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/astranis/jobs/4621894006",
+        "published_at": "2025-12-01",
+        "source_type": "job_posting",
+        "doc_id": "gh_astranis_4621894006"
+      }
+    ],
+    "rank": 30
+  },
+  {
+    "company_name": "Home Market Foods",
+    "domain": "",
+    "location": "Norwood, MA",
+    "last_seen": "2026-11-20",
+    "score": 0.32,
+    "tier": "Watch",
+    "signal_count": 1,
+    "source_count": 1,
+    "top_signals": [
+      "safety_stock_lead_time_review"
+    ],
+    "score_breakdown": {
+      "base_contributions": 0.32,
+      "breadth_bonus": 0.0,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "high",
+      "distinct_signals": [
+        "safety_stock_lead_time_review"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 2,
+      "counted_pairs": 1,
+      "contributions": [
+        {
+          "signal_id": "safety_stock_lead_time_review",
+          "source": "greenhouse",
+          "strength": "high",
+          "weight": 0.35,
+          "confidence": 0.9,
+          "recency_factor": 1.0,
+          "contribution": 0.315,
+          "doc_id": "gh_homemarketfoods_5303310007"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "safety_stock_lead_time_review",
+        "source": "greenhouse",
+        "strength": "high",
+        "weight": 0.35,
+        "confidence": 0.9,
+        "recency_factor": 1.0,
+        "contribution": 0.315,
+        "evidence_quote": "materials for Work Orders. Order spare parts for newly commissioned equipment and determine min/max levels depending on lead time and usage. Ensure accurate paperwork for purchase orders, material requests, invoice approval and accounting coding. Maintain",
+        "match_type": "direct",
+        "source_url": "https://job-boards.greenhouse.io/homemarketfoods/jobs/5303310007",
+        "published_at": "2026-11-20",
+        "source_type": "job_posting",
+        "doc_id": "gh_homemarketfoods_5303310007"
+      }
+    ],
+    "rank": 31
+  },
+  {
+    "company_name": "Nuro",
+    "domain": "",
+    "location": "Mountain View, California (HQ)",
+    "last_seen": "2026-11-23",
+    "score": 0.32,
+    "tier": "Watch",
+    "signal_count": 1,
+    "source_count": 1,
+    "top_signals": [
+      "corporate_ai_initiative"
+    ],
+    "score_breakdown": {
+      "base_contributions": 0.32,
+      "breadth_bonus": 0.0,
+      "source_diversity_bonus": 0.0,
+      "max_signal_strength": "medium_high",
+      "distinct_signals": [
+        "corporate_ai_initiative"
+      ],
+      "distinct_sources": [
+        "greenhouse"
+      ],
+      "raw_matches": 3,
+      "counted_pairs": 1,
+      "contributions": [
+        {
+          "signal_id": "corporate_ai_initiative",
+          "source": "greenhouse",
+          "strength": "medium_high",
+          "weight": 0.4,
+          "confidence": 0.8,
+          "recency_factor": 1.0,
+          "contribution": 0.32,
+          "doc_id": "gh_nuro_8357716"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "signal_id": "corporate_ai_initiative",
+        "source": "greenhouse",
+        "strength": "medium_high",
+        "weight": 0.4,
+        "confidence": 0.8,
+        "recency_factor": 1.0,
+        "contribution": 0.32000000000000006,
+        "evidence_quote": "other leading investors. About the Team Nuro\u2019s Autonomy org is a tightly integrated group building a unified, data-driven, AI-first system. We are deeply convinced that a unified system will deliver the highest performance, and we design the team structure",
+        "match_type": "direct",
+        "source_url": "https://nuro.ai/careersitem?gh_jid=8357716",
+        "published_at": "2026-11-23",
+        "source_type": "job_posting",
+        "doc_id": "gh_nuro_8357716"
+      }
+    ],
+    "rank": 32
+  }
+]

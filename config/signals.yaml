@@ -1,0 +1,205 @@
+signals:
+  - id: material_shortages_disrupt_production
+    name: Material shortages disrupt production
+    strength: very_high
+    weight: 5
+    direct_keywords:
+      - "material shortage"
+      - "shortage of materials"
+      - "parts shortage"
+      - "component shortage"
+    indirect_prompt: >
+      Does the text describe materials or parts being unavailable and
+      disrupting or threatening production schedules?
+    stockly_alignment: ["Shortage Alerts", "Supply Planning"]
+
+  - id: excess_inventory_and_shortages
+    name: Excess inventory and shortages coexist
+    strength: very_high
+    weight: 5
+    direct_keywords:
+      - "excess inventory"
+      - "obsolete inventory"
+      - "slow-moving inventory"
+    indirect_prompt: >
+      Does the text describe some materials being overstocked while others
+      are short at the same time?
+    stockly_alignment: ["Inventory Optimization"]
+
+  - id: safety_stock_lead_time_review
+    name: Safety stock and lead times reviewed periodically
+    strength: high
+    weight: 0.35
+    direct_keywords:
+      - "safety stock"
+      - "lead time"
+      - "reorder point"
+      - "min/max levels"
+    indirect_prompt: >
+      Does the text describe setting, reviewing, or maintaining safety stock
+      levels or supplier lead times?
+    stockly_alignment: ["Supply Planning", "Dashboard"]
+
+  - id: supplier_delays_manual_investigation
+    name: Supplier delays require manual order-impact investigation
+    strength: high
+    weight: 0.5
+    direct_keywords:
+      - "supplier delay"
+      - "past-due PO"
+      - "supplier performance"
+    indirect_prompt: >
+      Does the text describe chasing late suppliers or manually figuring out
+      which orders or jobs are affected by a supplier delay?
+    stockly_alignment: ["Supplier Management", "Shortage Alerts"]
+
+  - id: pfep_kanban
+    name: PFEP or Kanban implementation
+    strength: very_high
+    weight: 5
+    direct_keywords:
+      - "PFEP"
+      - "plan for every part"
+      - "Kanban"
+      - "two-bin"
+      - "point-of-use replenishment"
+    indirect_prompt: >
+      Does the text describe designing point-of-use replenishment, two-bin
+      systems, or a plan for every part?
+    stockly_alignment: ["Inventory Optimization", "Dashboard"]
+
+  - id: inventory_reduction_mandate
+    name: Inventory reduction mandate without service compromise
+    strength: very_high
+    weight: 5
+    direct_keywords:
+      - "reduce inventory"
+      - "inventory reduction"
+      - "inventory turns"
+      - "working capital"
+    indirect_prompt: >
+      Does the text describe a goal to lower inventory while maintaining
+      service levels or on-time delivery?
+    stockly_alignment: ["Inventory Optimization"]
+
+  - id: manual_daily_shortage_reports
+    name: Manual daily shortage reports
+    strength: high
+    weight: 4
+    direct_keywords:
+      - "daily shortage report"
+      - "shortage list"
+      - "hot list"
+      - "short parts"
+    indirect_prompt: >
+      Does the text describe a person manually compiling a daily or morning
+      list of short parts or hot items for production?
+    stockly_alignment: ["Dashboard", "Shortage Alerts"]
+
+  - id: emergency_purchases_expediting
+    name: Emergency purchases / expediting
+    strength: high
+    weight: 4
+    direct_keywords:
+      - "expedite"
+      - "emergency purchase"
+      - "premium freight"
+      - "rush order"
+    indirect_prompt: >
+      Does the text describe buying materials urgently or paying extra to
+      speed up delivery to protect production?
+    stockly_alignment: ["Supplier Management"]
+
+  - id: confirmed_vs_requested_dates
+    name: Confirmed dates differ from requested dates
+    strength: high
+    weight: 4
+    direct_keywords:
+      - "confirmed date"
+      - "requested date"
+      - "promise date"
+      - "commit date"
+    indirect_prompt: >
+      Does the text describe a gap between the date a planner asked for and
+      the date the supplier or system confirmed?
+    stockly_alignment: ["Supply Planning", "Dashboard"]
+
+  - id: frequent_schedule_revisions
+    name: Frequent production schedule revisions
+    strength: medium_high
+    weight: 0.5
+    direct_keywords:
+      - "schedule changes"
+      - "schedule revisions"
+      - "reschedule"
+      - "changing priorities"
+    indirect_prompt: >
+      Does the text describe production schedules changing often or the
+      planner having to constantly re-plan?
+    stockly_alignment: ["Supply Planning"]
+
+  - id: increasing_product_variety
+    name: Increasing product variety
+    strength: high
+    weight: 4
+    direct_keywords:
+      - "product variety"
+      - "SKU proliferation"
+      - "more SKUs"
+      - "product mix"
+    indirect_prompt: >
+      Does the text describe a growing number of products, SKUs, or
+      configurations the planner must manage?
+    stockly_alignment: ["Inventory Optimization"]
+
+  - id: difficulty_hiring_planners
+    name: Difficulty hiring experienced planners
+    strength: medium_high
+    weight: 3
+    direct_keywords: []
+    indirect_prompt: >
+      Is this a materials planner or supply chain planner role that appears
+      hard to fill (senior, specialized, or reposted)?
+    stockly_alignment: ["Dashboard"]
+
+  - id: knowledge_concentrated
+    name: Knowledge concentrated in a few employees
+    strength: medium_high
+    weight: 3
+    direct_keywords:
+      - "tribal knowledge"
+      - "single point of failure"
+      - "key person"
+    indirect_prompt: >
+      Does the text describe critical planning knowledge living with one or
+      two people, or a need to document processes?
+    stockly_alignment: ["Dashboard"]
+
+  - id: erp_modernization
+    name: ERP modernization
+    strength: conditional
+    weight: 1
+    direct_keywords:
+      - "ERP implementation"
+      - "ERP migration"
+      - "ERP upgrade"
+      - "new ERP"
+    indirect_prompt: >
+      Does the text describe replacing, upgrading, or migrating an ERP system?
+    stockly_alignment: ["ERP Integration"]
+
+  - id: corporate_ai_initiative
+    name: Corporate AI initiative
+    strength: medium_high
+    weight: 0.4
+    direct_keywords:
+      - "AI initiative"
+      - "AI transformation"
+      - "AI-first"
+    indirect_prompt: >
+      Does the text describe a company-wide AI program that this specific
+      role will actively participate in? Reject generic marketing taglines
+      like "powered by an AI operating system" or boilerplate company
+      descriptions. Only match if the role's responsibilities involve
+      supply planning, inventory, or procurement with AI.
+    stockly_alignment: ["AI Planning"]
